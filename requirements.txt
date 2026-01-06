@@ -1,0 +1,6 @@
+aiogram>=3.10.0
+sqlalchemy>=2.0.0
+asyncpg
+pydantic-settings
+apscheduler
+python-dotenv
