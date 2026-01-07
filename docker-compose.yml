@@ -8,7 +8,7 @@ services:
       POSTGRES_DB: ${DB_NAME}
       TZ: Europe/Moscow  # <--- ДОБАВЛЕНО
     ports:
-      - "${DB_PORT}:5432"
+      - "${DB_EXTERNAL_PORT}:5432"
     volumes:
       - pgdata:/var/lib/postgresql/data
     restart: always
